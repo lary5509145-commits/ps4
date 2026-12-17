@@ -1,13 +1,13 @@
 {
-  "name": "My Custom Catalog",
-  "games": [
+  "DATA": [
     {
-      "title": "Totally Accurate Battle Simulator",
       "title_id": "CUSA29952",
-      "region": "USA",
+      "name": "Totally Accurate Battle Simulator",
       "version": "9.00+",
-      "type": "Game",
-      "url": "https://us1.akirabox.com/uploads/users/XLJlGnnlG15w/rmoIzqfQyEELw7aFAurl-Totally.Accurate.Battle.Simulator-CUSA29952-USA-Game__9.00__-PS4__PSPKG.com_.pkg?access=1797635017051.C3PL32347K6OxBsqsfuWhoizu7--m_EEypQq3cTB0nE.VG90YWxseS5BY2N1cmF0ZS5CYXR0bGUuU2ltdWxhdG9yLUNVU0EyOTk1Mi1VU0EtR2FtZSAoOS4wMCspLVBTNCBbUFNQS0cuY29tXS5wa2c"
+      "region": "USA",
+      "pkg_url": "https://us1.akirabox.com/uploads/users/XLJlGnnlG15w/rmoIzqfQyEELw7aFAurl-Totally.Accurate.Battle.Simulator-CUSA29952-USA-Game__9.00__-PS4__PSPKG.com_.pkg?access=1797635017051.C3PL32347K6OxBsqsfuWhoizu7--m_EEypQq3cTB0nE.VG90YWxseS5BY2N1cmF0ZS5CYXR0bGUuU2ltdWxhdG9yLUNVU0EyOTk1Mi1VU0EtR2FtZSAoOS4wMCspLVBTNCBbUFNQS0cuY29tXS5wa2c",
+      "size": "0 MB",
+      "cover_url": ""
     }
   ]
 }
