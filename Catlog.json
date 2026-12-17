@@ -1,0 +1,13 @@
+{
+  "name": "My Custom Catalog",
+  "games": [
+    {
+      "title": "Totally Accurate Battle Simulator",
+      "title_id": "CUSA29952",
+      "region": "USA",
+      "version": "9.00+",
+      "type": "Game",
+      "url": ""
+    }
+  ]
+}
